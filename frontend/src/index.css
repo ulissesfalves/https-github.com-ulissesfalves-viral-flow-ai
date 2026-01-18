@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* FORÇA O LAYOUT A OCUPAR 100% DA TELA */
+:root, html, body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #020617; /* Garante que o fundo branco nunca apareça */
+  overflow: hidden; /* Evita barras de rolagem indesejadas na janela principal */
+}
+
+/* O elemento onde o React é montado também precisa ser tela cheia */
+#root {
+  height: 100%;
+  width: 100%;
+  display: flex; /* Importante para o layout flex do App.tsx funcionar */
+}

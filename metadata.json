@@ -1,0 +1,5 @@
+{
+  "name": "ViralFlow AI",
+  "description": "Frontend interface for an automated viral video generation pipeline. Features a live 'Writer/Critic' AI scripting engine powered by Gemini, with simulated asset generation and rendering states.",
+  "requestFramePermissions": []
+}

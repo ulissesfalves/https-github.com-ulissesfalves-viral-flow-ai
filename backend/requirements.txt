@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+google-genai
+moviepy>=2.1.1
+gTTS
+pydantic
+pillow
+numpy
+openai
